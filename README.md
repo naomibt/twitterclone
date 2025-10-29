@@ -1,36 +1,139 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Twitter Clone
+
+A Twitter clone built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- ✅ Mock user login/signup screens
+- ✅ Home feed displaying tweets from other users
+- ✅ Ability to post new tweets
+- ✅ Like and retweet functionality
+- ✅ Commenting on tweets
+- ✅ User profile page displaying user's tweets and information
+- ✅ Responsive design for mobile and desktop views
+- ✅ Mock data from JSON file
+- ✅ Deployed on Vercel
+
+## Tech Stack
+
+- **Framework**: Next.js 14 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Heroicons
+- **Avatars**: DiceBear Avatars API
+- **Deployment**: Vercel
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd twitter-clone
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+This application is configured for deployment on Vercel:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Push your code to GitHub
+2. Connect your GitHub repository to Vercel
+3. Vercel will automatically detect Next.js and deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Live Demo
 
-## Deploy on Vercel
+The application is deployed and available at: [https://twitter-clone-demo.vercel.app](https://twitter-clone-demo.vercel.app)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+├── app/                    # Next.js app directory
+│   ├── login/             # Login page
+│   ├── signup/            # Signup page
+│   ├── profile/           # User profile page
+│   ├── layout.tsx         # Root layout
+│   ├── page.tsx           # Home page
+│   └── globals.css        # Global styles
+├── components/            # React components
+│   ├── Sidebar.tsx        # Navigation sidebar
+│   ├── Header.tsx         # Top header
+│   ├── TweetComposer.tsx  # Tweet composition
+│   ├── TweetFeed.tsx      # Tweet feed display
+│   ├── TweetCard.tsx      # Individual tweet card
+│   ├── CommentCard.tsx    # Individual comment
+│   └── ProfileHeader.tsx  # Profile header
+├── lib/                   # Utility functions
+│   └── mockData.ts        # Mock data handlers
+├── types/                 # TypeScript types
+│   └── index.ts           # Type definitions
+└── public/                # Static assets
+    └── mock-data.json     # Mock data
+```
+
+## Features Overview
+
+### Authentication
+- Mock login and signup forms
+- Simple localStorage-based session management
+
+### Feed
+- Timeline of tweets from all users
+- Real-time-like updates (refreshes on actions)
+
+### Tweet Actions
+- Post new tweets with character limit
+- Like tweets
+- Retweet tweets
+- Comment on tweets
+
+### User Profiles
+- User information display
+- User's tweet history
+- Follower/following counts
+
+### Responsive Design
+- Mobile-first approach
+- Collapsible sidebar on mobile
+- Optimized layouts for all screen sizes
+
+## Mock Data
+
+The application uses mock data stored in `public/mock-data.json` with sample users and tweets. In a real application, this would be replaced with API calls.
+
+## Styling
+
+The application uses Tailwind CSS with:
+- Dark mode support
+- Custom color schemes
+- Responsive utilities
+- Hover and focus states
+- Smooth transitions
+
+## Future Enhancements
+
+- Real user authentication
+- Real-time updates with WebSockets
+- Image uploads
+- Direct messaging
+- Search functionality
+- Notifications
+- Advanced filtering and sorting

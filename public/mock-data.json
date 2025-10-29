@@ -1,0 +1,169 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "johndoe",
+      "displayName": "John Doe",
+      "email": "john@example.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
+      "bio": "Software developer passionate about React and Next.js",
+      "followers": 1234,
+      "following": 567,
+      "joinDate": "2020-03-15",
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "2",
+      "username": "sarahsmith",
+      "displayName": "Sarah Smith",
+      "email": "sarah@example.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+      "bio": "UI/UX Designer creating beautiful digital experiences",
+      "followers": 2890,
+      "following": 1234,
+      "joinDate": "2019-08-22",
+      "location": "New York, NY"
+    },
+    {
+      "id": "3",
+      "username": "techguru",
+      "displayName": "Tech Guru",
+      "email": "tech@example.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Tech",
+      "bio": "Tech enthusiast sharing the latest in programming and AI",
+      "followers": 4567,
+      "following": 890,
+      "joinDate": "2018-11-10",
+      "location": "Seattle, WA"
+    },
+    {
+      "id": "4",
+      "username": "designqueen",
+      "displayName": "Design Queen",
+      "email": "design@example.com",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Design",
+      "bio": "Graphic designer with a passion for minimalist aesthetics",
+      "followers": 3456,
+      "following": 2341,
+      "joinDate": "2021-01-05",
+      "location": "Los Angeles, CA"
+    }
+  ],
+  "tweets": [
+    {
+      "id": "1",
+      "userId": "1",
+      "content": "Just finished building a new feature with Next.js 14 and the App Router. The new features are amazing! 🚀 #NextJS #React",
+      "timestamp": "2024-10-29T10:30:00Z",
+      "likes": 45,
+      "retweets": 12,
+      "comments": [
+        {
+          "id": "c1",
+          "userId": "2",
+          "content": "Looks great! Can't wait to try it out.",
+          "timestamp": "2024-10-29T11:00:00Z",
+          "likes": 3
+        },
+        {
+          "id": "c2",
+          "userId": "3",
+          "content": "App Router is a game changer!",
+          "timestamp": "2024-10-29T11:15:00Z",
+          "likes": 5
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "content": "Working on a new design system. Loving how Tailwind CSS makes styling so much easier. The utility-first approach is perfect for rapid prototyping! 🎨 #TailwindCSS #Design",
+      "timestamp": "2024-10-29T09:15:00Z",
+      "likes": 78,
+      "retweets": 23,
+      "comments": [
+        {
+          "id": "c3",
+          "userId": "4",
+          "content": "Tailwind is amazing! Have you tried the new JIT mode?",
+          "timestamp": "2024-10-29T09:45:00Z",
+          "likes": 8
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "userId": "3",
+      "content": "AI is transforming the way we code. Just used GitHub Copilot to generate an entire function. The future is here! 🤖 #AI #Programming",
+      "timestamp": "2024-10-29T08:00:00Z",
+      "likes": 156,
+      "retweets": 67,
+      "comments": [
+        {
+          "id": "c4",
+          "userId": "1",
+          "content": "Copilot is incredible! It saves so much time.",
+          "timestamp": "2024-10-29T08:30:00Z",
+          "likes": 12
+        },
+        {
+          "id": "c5",
+          "userId": "4",
+          "content": "I'm still getting used to it, but it's definitely helpful!",
+          "timestamp": "2024-10-29T09:00:00Z",
+          "likes": 6
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "userId": "4",
+      "content": "Just launched my new portfolio website! Built with Next.js and styled with Tailwind. Check it out and let me know what you think! 🌟 #Portfolio #WebDesign",
+      "timestamp": "2024-10-29T07:30:00Z",
+      "likes": 92,
+      "retweets": 34,
+      "comments": [
+        {
+          "id": "c6",
+          "userId": "2",
+          "content": "Love the design! The color scheme is perfect.",
+          "timestamp": "2024-10-29T08:00:00Z",
+          "likes": 15
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "userId": "1",
+      "content": "Coffee and code - the perfect combination for a productive morning! ☕💻 What's your coding ritual?",
+      "timestamp": "2024-10-29T06:45:00Z",
+      "likes": 34,
+      "retweets": 8,
+      "comments": []
+    },
+    {
+      "id": "6",
+      "userId": "3",
+      "content": "Excited to announce that I've joined a new startup working on machine learning! The team is amazing and the projects are cutting-edge. 🚀 #ML #Startups",
+      "timestamp": "2024-10-28T18:30:00Z",
+      "likes": 203,
+      "retweets": 89,
+      "comments": [
+        {
+          "id": "c7",
+          "userId": "1",
+          "content": "Congratulations! That's awesome news!",
+          "timestamp": "2024-10-28T19:00:00Z",
+          "likes": 25
+        },
+        {
+          "id": "c8",
+          "userId": "2",
+          "content": "So happy for you! Wishing you all the best!",
+          "timestamp": "2024-10-28T19:30:00Z",
+          "likes": 18
+        }
+      ]
+    }
+  ]
+}
